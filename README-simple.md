@@ -71,7 +71,7 @@ For my site, I pursued a [describe your vibe in 2-3 words] aesthetic.
 ## Technical skills demonstrated
 
 - Semantic HTML
-- CSS layout with Flexbox and Grid
+- CSS layout with [Flexbox, Grid, or both]
 - Responsive design with media queries
 - CSS custom properties (variables)
 - CSS transitions and keyframe animation

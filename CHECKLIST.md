@@ -19,6 +19,7 @@ Design page, and build page, Part 2.
 
 - [ ] Looked back at my Week 1 Moodz and Vibes.
 - [ ] My Figma file has three pages: `Styles`, `Specs` and `Design`.
+- [ ] `Specs` has my offer, my call to action, my services, my breakpoint and my motion.
 - [ ] `Styles` has two fonts: one for headings, one for body text.
 - [ ] `Styles` has five colors: background, text, accent, secondary, and one for error or success.
 - [ ] `Design` has a `Mobile` frame, 375px wide.
@@ -60,7 +61,7 @@ Build page, Part 3, Technical requirements.
 - [ ] A `prefers-reduced-motion` query that switches both off.
 - [ ] Every `label` in my form has a `for` that matches its field’s `id`.
 - [ ] A field shows a visible outline when it has focus.
-- [ ] A test message from my form reached my email.
+- [ ] A test message from my form reached my email through Web3Forms.
 - [ ] After it sends, my form lands on my own `thanks.html`.
 - [ ] Every image has descriptive `alt` text.
 - [ ] My own favicon shows in the browser tab.
@@ -91,7 +92,7 @@ Build page, Part 1, and AI and sources. The README templates are in the template
 - [ ] Deleted the “How to use” comment block at the top.
 
 ## Part 7 · Turn in
-Build page, Part 6. Due Wednesday, December 9, 1:00 p.m..
+Build page, Part 6. Due Wednesday, December 9, 1:00 p.m.
 
 - [ ] Committed everything, then clicked **Sync Changes**.
 - [ ] The **Actions** tab shows a green run.

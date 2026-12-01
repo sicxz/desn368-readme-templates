@@ -13,7 +13,7 @@ Templates for your portfolio repository in DESN 368, Fall 2026: a README in two 
 1. Open `README-simple.md` or `README-with-tables.md`.
 2. Click the **Copy raw file** button at the top right of the file.
 3. In your Codespace, open your own `README.md`. Select everything in it and paste.
-4. Replace every `[bracketed]` part with your own words and links.
+4. Replace every `[bracketed]` part with your own words and links. In the tables version, replace each `#000000` too.
 5. Delete the "How to use" comment block at the top.
 6. Commit and sync.
 
